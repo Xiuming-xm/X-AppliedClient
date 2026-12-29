@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "xappliedclient",
+  "version": "${version}",
+  "name": "X-AppliedClient",
+  "description": "AE2 的纯客户端附属：在 AE 终端里收藏资源（金色星标、始终置顶）或隐藏资源（仅影响显示，库存不变）。支持按标签/模组批量隐藏与白名单，条目带真实图标与中文名。不发送任何网络包，不改变 AE2 的库存、合成与下单逻辑。",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.xiuming.xappliedclient.fabric.XAppliedClientFabric"
+    ],
+    "modmenu": [
+      "com.xiuming.xappliedclient.fabric.XAppliedClientModMenu"
+    ]
+  },
+  "mixins": [
+    "xappliedclient.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": ">=1.20.1 <1.20.2",
+    "fabric-api": "*",
+    "xcore": ">=0.21.1",
+    "ae2": "*"
+  },
+  "suggests": {
+    "modmenu": ">=7.0.0"
+  }
+}

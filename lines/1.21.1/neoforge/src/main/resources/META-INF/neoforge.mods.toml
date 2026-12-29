@@ -1,0 +1,44 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "All-Rights-Reserved"
+
+[[mods]]
+modId = "xappliedclient"
+version = "${version}"
+displayName = "X-AppliedClient"
+authors = "Xiuming_xm"
+displayTest = "IGNORE_ALL"
+description = '''
+AE2 的纯客户端附属：在 AE 终端里收藏资源（金色星标、始终置顶）或隐藏资源（仅影响显示，库存不变）。支持按标签/模组批量隐藏与白名单，条目带真实图标与中文名。不发送任何网络包，不改变 AE2 的库存、合成与下单逻辑。
+'''
+
+[[mixins]]
+config = "xappliedclient.mixins.json"
+
+[[dependencies.xappliedclient]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.233,)"
+ordering = "NONE"
+side = "CLIENT"
+
+[[dependencies.xappliedclient]]
+modId = "minecraft"
+type = "required"
+versionRange = "[0.21.1,)"
+ordering = "NONE"
+side = "CLIENT"
+
+[[dependencies.xappliedclient]]
+modId = "xcore"
+type = "required"
+versionRange = "[0.21.1,)"
+ordering = "AFTER"
+side = "CLIENT"
+
+[[dependencies.xappliedclient]]
+modId = "ae2"
+type = "required"
+versionRange = "[19.0.0,)"
+ordering = "AFTER"
+side = "CLIENT"
